@@ -1,19 +1,17 @@
 ### Howdy, folks! ☘️ 👋
 
-I'm a 24 year old game developer from Indonesia. I love to learn new things, particularly things related to game and mobile development, also design related stuff, 3D or 2D. I'm also recent graduate of Apple Developer Academy @BINUS and have made some apps and games to solve real life problems there, which you can definitely check out in my github repositories or my team github repositories.
+I'm a 24 year old developer from Indonesia. I love to learn new things, particularly things related to creative technology development. I'm also a graduate of Apple Developer Academy @BINUS and have made some apps to solve real life problems there, which you can definitely check out in my github repositories or my team github repositories.
 
 ### More about me
 🧘🏼‍♂️ Pronouns: She/Her
 
-💻 Code Language I have learned so far: C++, C#, Java, HTML, JavaScript, CSS, PHP, Swift, Objective-C
+💻 Code Language I have learned so far: C++, C#, Java, HTML, JavaScript, CSS, PHP, Swift, Objective-C, Python
 
-🥂 I'm interested in game and mobile app development. I'm currently learning game development on both unity and unreal. I also currently improving my iOS Development to expand from what I learned in the academy (particularly on the use of external library and networking concept in Swift, as well as the Design Patterns). I would also like to learn other tech stack, like Machine Learning, AR/VR, etc in the future!
-
-💎 I can do low poly 3D Modeling, currently learning to make a more detailed model
+🥂 I'm interested in development of creative technologies and technologies that solve real life problem. My dream is to one day make a magnificent interactive display like the ones made at Teamlab and also explore the various advancement technology can make to our everyday experiences, whether it's through silly multimedia app or smart machine learning solution.
 
 👌🏻 I work with an amazing group of people during my time in the academy, being part of the iCU team. If you want to check out our work, like our folklore storytelling iOS based AR Game, Carita, you can go to our team repository here: https://github.com/iCUTeam (Do check out other members git as well if you would like!)
 
-🎮 I am an avid gamer, I have played different genre of game, but my overall go-to would be adventure based game. Would like to try to develop those kind of games as well
+🎮 I am an avid gamer, I have played different genre of game, but my overall go-to would be adventure based game.
 
 ### Reach me on
 
